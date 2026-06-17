@@ -1,0 +1,15 @@
+Music credits — Posture Grove
+=============================
+
+All music tracks in this folder are by Kevin MacLeod (incompetech.com),
+licensed under Creative Commons: By Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+
+Tracks used:
+  ambient-twilight.mp3   "Atlantean Twilight"        — Kevin MacLeod
+  piano-meditation.mp3   "Meditation Impromptu 01"   — Kevin MacLeod
+  stillness-pensif.mp3   "Pensif"                    — Kevin MacLeod
+  calm-calmant.mp3       "Calmant"                   — Kevin MacLeod
+  chill-easy-lemon.mp3   "Easy Lemon"                — Kevin MacLeod
+
+Attribution is also shown in-app in the Soundscape panel.
